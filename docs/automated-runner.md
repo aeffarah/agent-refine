@@ -5,7 +5,7 @@ Python 3.10+, POSIX process groups, installed OpenCode and a configured model. S
 ```sh
 python3 runner.py write-v1 --profile m4-ornith-cli-01 \
   --model local/ornith-1.5-9b-mlx \
-  --config "$HOME/Projects/first-website/opencode.json"
+  --config ./opencode.json
 ```
 
 The runner creates a fresh workspace outside the repository, sets cwd, PWD and --dir, launches OpenCode in build mode without --auto, records JSON events and stderr, enforces the frozen task's wall-clock budget, scores the files using benchmark.py, and attempts a session export. Report and raw logs are stored under gitignored private/runner/; never commit raw logs. The runner does not publish results. Choose a new --start-trial number for reruns. --trials N runs sequentially but stops the batch after timeout or abort until inference cancellation is verified. --condition execution-first uses the documented prefix unchanged. The default is baseline.
