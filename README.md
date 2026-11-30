@@ -53,7 +53,7 @@ See the [aggregate baseline](benchmarks/001-ornith-baseline.json) and [evaluatio
 
 See the [governor guide](docs/reasoning-governor.md) and [experimental bounded recovery](docs/bounded-recovery.md).
 
-See the [direct staged executor](docs/direct-executor.md) for an experimental local tool loop without OpenCode. It is not yet validated against the live model.
+See the [direct staged executor](docs/direct-executor.md) for an experimental local tool loop without OpenCode. Initial live trials are recorded under `benchmarks/results/kpi-v1/m4-ornith-direct-nothink-01/` (two of five `direct-lines` runs passed acceptance in 24.833s and 28.412s).
 
 ## Diagnostics
 

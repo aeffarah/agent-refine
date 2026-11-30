@@ -7,7 +7,7 @@ from urllib.error import URLError
 
 URL = "http://127.0.0.1:1235/api/v1/models"
 TIMEOUT = 3
-DEFAULT_MODEL = "ornith-1.5-9b-mlx@4bit"
+DEFAULT_MODEL = "inkling-2-mini@q2_k_xl"
 
 
 def fail(message):

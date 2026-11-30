@@ -44,4 +44,4 @@ Comparison groups by task, profile and condition, rejects duplicate trial IDs, a
 
 The runner prepares fixtures and independently checks resulting files, but does not execute the agent, enforce a timeout or sandbox, or run generated HTML/JS. Wall time and termination status are operator-reported. Static HTML checks are intentionally narrow. Successful tests do not prove visual quality. A scored timeout or abort is a failure under this protocol, even when files pass acceptance, to keep the termination criterion explicit.
 
-Reports omit file contents, local paths and raw transcripts. Use neutral profile IDs and review reports before publishing. Raw session exports and working directories stay private. The retrospective 001 case study is not comparable to these frozen tasks; no controlled model runs have been recorded yet.
+Reports omit file contents, local paths and raw transcripts. Use neutral profile IDs and review reports before publishing. Raw session exports and working directories stay private. The retrospective 001 case study is not comparable to these frozen tasks; reviewed aggregate runs are recorded under `benchmarks/results/`.
